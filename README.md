@@ -9,7 +9,7 @@ pretending nothing happened, three pickles deep in a poker game with the
 chips stacked, the milk carton standing sentry, a late-night pizza box two
 slices short, and a cat stalking the glow under the shelves.
 
-The scene is drawn at 2048x2048 and downscaled to 1024x1024 with a 2x2 box filter;/
+The scene is drawn at 2048x2048 and downscaled to 1024x1024 with a 2x2 box filter;
 there is no randomness anywhere, so every run produces a byte-identical
 `/output/entry.png` (PNG, 1024x1024, under 1 MiB).
 
